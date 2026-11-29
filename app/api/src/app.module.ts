@@ -8,6 +8,7 @@ import { DbModule } from './db/db.module';
 import { AuthenticationModule } from '@nestjs/authentication';
 import { AuthorizationModule } from '@nestjs/authorization';
 import { ReferralCodesModule } from './v1/referral-codes/referral-codes.module';
+import { NetworkModule } from './v1/network/network.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -33,7 +34,8 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     AuthorizationModule.forRoot(),
     AuthModule,
     DbModule,
-    ReferralCodesModule
+    ReferralCodesModule,
+    NetworkModule
   ],
   controllers: [AppController],
   providers: [AppService],

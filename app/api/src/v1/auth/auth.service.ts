@@ -7,7 +7,6 @@ import { LoginDTO } from './dto/login.dto';
 import { ReferralCodesRepository } from '../referral-codes/referral-codes.repository';
 import { InjectDrizzle } from '@nestjs/drizzle';
 import type { Database } from '../../db/database';
-import type { UserStatus } from '@orchid-mlm/types';
 
 @Injectable()
 export class AuthService {
